@@ -1,0 +1,6 @@
+<linker>
+  <assembly fullname="System" preserve="all"/>
+  <assembly fullname="System.Core" preserve="all"/>
+  <assembly fullname="System.Xml" preserve="all"/>
+  <assembly fullname="mscorlib" preserve="all"/>
+</linker>

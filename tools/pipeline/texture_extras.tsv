@@ -1,0 +1,20 @@
+target	intermediate	note
+textures/Things/Building/GravEngine/GravEngine.png	dlc/Odyssey/textures/assets/data/odyssey/textures/things/building/ancient/gravengine.png	from container assets/data/odyssey/textures/things/building/ancient/gravengine.png
+textures/Things/Mote/SubcoreEncoder_East.png	dlc/Biotech/textures/assets/data/biotech/textures/things/building/production/subcoreencoder_east.png	from container assets/data/biotech/textures/things/building/production/subcoreencoder_east.png
+textures/Things/Mote/SubcoreEncoder_North.png	dlc/Biotech/textures/assets/data/biotech/textures/things/building/production/subcoreencoder_north.png	from container assets/data/biotech/textures/things/building/production/subcoreencoder_north.png
+textures/Things/Mote/SubcoreEncoder_South.png	dlc/Biotech/textures/assets/data/biotech/textures/things/building/production/subcoreencoder_south.png	from container assets/data/biotech/textures/things/building/production/subcoreencoder_south.png
+textures/Things/Projectile/HellsphereCannon.png	dlc/Biotech/textures/assets/data/biotech/textures/things/item/equipment/weaponranged/hellspherecannon.png	from container assets/data/biotech/textures/things/item/equipment/weaponranged/hellspherecannon.png
+textures/UI/Abilities/Convert.png	dlc/Ideology/textures/assets/data/ideology/textures/things/mote/speechsymbols/convert.png	from container assets/data/ideology/textures/things/mote/speechsymbols/convert.psd
+textures/UI/Abilities/PiercingSpine.png	dlc/Biotech/textures/assets/data/biotech/textures/things/projectile/piercingspine.png	from container assets/data/biotech/textures/things/projectile/piercingspine.png
+textures/UI/Abilities/SolarPinhole.png	dlc/Royalty/textures/assets/data/royalty/textures/things/mote/solarpinhole.png	from container assets/data/royalty/textures/things/mote/solarpinhole.psd
+textures/UI/Abilities/WordOfInspiration.png	dlc/Royalty/textures/assets/data/royalty/textures/things/mote/speechsymbols/wordofinspiration.png	from container assets/data/royalty/textures/things/mote/speechsymbols/wordofinspiration.psd
+textures/UI/Abilities/WordOfJoy.png	dlc/Royalty/textures/assets/data/royalty/textures/things/mote/speechsymbols/wordofjoy.png	from container assets/data/royalty/textures/things/mote/speechsymbols/wordofjoy.psd
+textures/UI/Abilities/WordOfLove.png	dlc/Royalty/textures/assets/data/royalty/textures/things/mote/speechsymbols/wordoflove.png	from container assets/data/royalty/textures/things/mote/speechsymbols/wordoflove.psd
+textures/UI/Abilities/WordOfSerenity.png	dlc/Royalty/textures/assets/data/royalty/textures/things/mote/speechsymbols/wordofserenity.png	from container assets/data/royalty/textures/things/mote/speechsymbols/wordofserenity.psd
+textures/UI/Abilities/WordOfTrust.png	dlc/Royalty/textures/assets/data/royalty/textures/things/mote/speechsymbols/wordoftrust.png	from container assets/data/royalty/textures/things/mote/speechsymbols/wordoftrust.psd
+textures/UI/Abilities/WorkDrive.png	dlc/Ideology/textures/assets/data/ideology/sounds/pawn/abilities/workdrive.png	from container assets/data/ideology/sounds/pawn/abilities/workdrive.wav
+textures/UI/CodexEntries/FleshmassHeart.png	dlc/Anomaly/textures/assets/data/anomaly/textures/things/building/fleshmassheart.png	from container assets/data/anomaly/textures/things/building/fleshmassheart.psd
+textures/UI/CodexEntries/GoldenCube.png	dlc/Anomaly/textures/assets/data/anomaly/textures/things/item/special/goldencube.png	from container assets/data/anomaly/textures/things/item/special/goldencube.png
+textures/UI/CodexEntries/Noctolith.png	dlc/Anomaly/textures/assets/data/anomaly/textures/things/building/noctolith/noctolith.png	from container assets/data/anomaly/textures/things/building/noctolith/noctolith.png
+textures/UI/CodexEntries/PitGate.png	dlc/Anomaly/textures/assets/data/anomaly/textures/things/building/pitgate/pitgate.png	from container assets/data/anomaly/textures/things/building/pitgate/pitgate.png
+textures/UI/Commands/CallMechanoids.png	dlc/Odyssey/textures/assets/data/odyssey/sounds/pawn/abilities/callmechanoids.png	from container assets/data/odyssey/sounds/pawn/abilities/callmechanoids.wav

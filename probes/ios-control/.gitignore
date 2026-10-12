@@ -1,0 +1,9 @@
+# Unity-generated / build outputs (regenerable via IOSBuilder + repatch_ios.sh)
+Library/
+Temp/
+Logs/
+UserSettings/
+build/
+*.xcarchive
+*.ipa
+DerivedData/
